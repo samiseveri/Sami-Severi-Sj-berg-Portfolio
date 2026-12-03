@@ -1,8 +1,8 @@
-Staattiset mediatiedostot: kuvat, ikonit, CV-PDF ja harrastegalleria-JSON:it.
+Staattiset mediatiedostot: kuvat, ikonit, CV-PDF, todistukset ja harrastegalleria-JSON:it.
 
 ## Responsibilities
 - Tarjoaa profiilikuvan, projektikuvat ja harrastekuvat
-- Sisältää ladattavan CV:n ja some-ikonit
+- Sisältää ladattavan CV:n, some-ikonit ja todistusskannaukset (`assets/documents/certificates/`)
 - Toimittaa gallerian manifestit (`assets/images/hobbies/*-gallery.json`), joita hobby-details hakee `fetch`-kutsulla
 
 ## Tech Stack

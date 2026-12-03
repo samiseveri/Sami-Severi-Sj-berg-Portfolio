@@ -2085,6 +2085,30 @@ ol {
   margin-bottom: 0.5rem;
 }
 
+.edu-cert-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  margin-top: 0.75rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.edu-cert-link:hover,
+.edu-cert-link:focus-visible {
+  text-decoration: underline;
+}
+
+.edu-section-heading {
+  margin: 2.5rem 0 1.25rem;
+}
+
+.edu-section-heading:first-child {
+  margin-top: 0;
+}
+
 /* --------------------------------------------------------------------------
    Hobbies
    -------------------------------------------------------------------------- */
